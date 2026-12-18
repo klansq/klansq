@@ -16,7 +16,7 @@
 
 ## About Me
 
-I am an undergraduate student studying **Computer Engineering at New York University** with a minor in Cybersecurity. I am interested in exploring the intersection between software, hardware, and intelligent systems with a goal of working in the intelligence field.
+I am an undergraduate student studying **Computer Engineering at New York University** with a minor in Cybersecurity. I am interested in exploring the intersection between software, hardware, and intelligent systems.
 
 My interests span a variety of areas within the computer science and engineering field. Particularly, I am drawn to working in cybersecurity and intelligence, though I also like dabbling in other subfields. 
 
