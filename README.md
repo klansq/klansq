@@ -2,7 +2,7 @@
 
 # Hi there, I'm Xin <img src="https://github.com/XinRC/XinRC/blob/main/assets/Hi.gif" width="22px">
 
-### Computer Engineering Student at New York University
+### Computer Engineering and Cybersecurity student at New York University
 
 <p>
 <a href="https://github.com/XinRC"><img src="https://img.shields.io/badge/GitHub-XinRC-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
