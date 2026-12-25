@@ -18,7 +18,7 @@
 
 I am an undergraduate student studying **Computer Engineering at New York University**, with a minor in Cybersecurity. I am interested in exploring the intersection between software, hardware, and intelligent systems.
 
-My interests span a variety of areas within the computer science and engineering field. Particularly, I am drawn to working in the fields of cybersecurity and intelligence, though I also like dabbling in other subfields. 
+My interests span a variety of areas within the computer science and engineering field. Particularly, I am drawn to working in the fields of cybersecurity, intelligence, and policy - though I also like dabbling in other subfields. 
 
 ## Areas of Interest
 
@@ -37,6 +37,7 @@ My interests span a variety of areas within the computer science and engineering
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
   <img src="https://img.shields.io/badge/Verilog-1a348f?style=for-the-badge&logo=verilog&logoColor=#c5c2ff" alt="Verilog">
   <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly">
+  <img src="https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=R&logoColor=white" alt="R">
 </p>
 
 ### Tools and Technologies
